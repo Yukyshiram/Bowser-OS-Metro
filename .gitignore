@@ -1,0 +1,14 @@
+# Binarios generados
+*.exe
+*.o
+*.obj
+
+# Carpetas temporales comunes
+build/
+dist/
+test_outputs/
+
+# Archivos de sistema/editor
+.DS_Store
+Thumbs.db
+.vscode/
