@@ -1,8 +1,6 @@
 # Bowser OS - Metro Nexus Jalisco
 
-Soy **[Im_JVallejo](https://github.com/Yukyshiram)** y hice este proyecto para **Estructuras de Datos** en CUCEI. La idea fue imaginar un metro que conectara plazas centrales de Jalisco. Lo hice en C++ y le puse **Bowser OS** al menú de consola, con su propia animación de arranque.
-
-Puedes cambiar las estaciones y sus conexiones, elegir de dónde sales y adónde vas, y ver qué ruta toma menos tiempo.
+Proyecto de **Estructuras de Datos** hecho en C++ para el ciclo **2026-A**. El programa simula una red de metro inspirada en municipios de Jalisco. Puedes editar las estaciones y sus conexiones, elegir dos estaciones y calcular cuál es el trayecto de menor tiempo.
 
 ## Qué puedes hacer
 
@@ -44,16 +42,13 @@ powershell -ExecutionPolicy Bypass -File .\run_tests.ps1
 
 El script compila el programa y ejecuta siete casos de consola. Genera los archivos `_entrada.txt` y `_salida.txt` en `test_outputs/`. Puedes consultar la explicación de las clases, el grafo y Dijkstra en el [reporte técnico](docs/REPORTE.md).
 
-## Créditos
+## Datos del curso
 
-**Autor:** Im_JVallejo · [@Yukyshiram en GitHub](https://github.com/Yukyshiram)
-
-Si lo pruebas, empieza con Guadalajara → Chapala. Luego elimina la conexión entre Tonalá y Chapala, vuelve a calcular y fíjate por dónde te manda ahora. ¡Gracias por probar Bowser OS!
-
-## Más información
-
-- **Profe** · Noé Ortega Sánchez
-- **Universidad** · Universidad de Guadalajara, Centro Universitario de Ciencias Exactas e Ingenierías (CUCEI)
-- **Materia** · Estructuras de Datos
-- **Semestre** · 5.º
-- **Ciclo escolar** · 2026-A
+| | |
+| --- | --- |
+| Autor | Im_JVallejo |
+| Centro universitario | Centro Universitario de Ciencias Exactas e Ingenierías (CUCEI) |
+| Materia | Estructuras de Datos |
+| Profesor | Noé Ortega Sánchez |
+| Semestre | 5.º |
+| Ciclo escolar | 2026-A |
